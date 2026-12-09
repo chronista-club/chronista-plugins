@@ -24,7 +24,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/chronista-club/plugin-team-bucciarati.git",
-        "sha": "9c56b808a50fa3ed3f62b68d363ac632a07d9003"
+        "sha": "db0f77f9df2409cdb35b919a913eac033ce8cf8b"
       },
       "homepage": "https://github.com/chronista-club/plugin-team-bucciarati",
       "keywords": ["review", "testing", "quality"]
