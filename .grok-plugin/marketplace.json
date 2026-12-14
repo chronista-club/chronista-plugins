@@ -36,7 +36,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/chronista-club/plugin-vantage-point.git",
-        "sha": "86a0cdb16ded2d9f07c17f832a8f91b54482b6d9"
+        "sha": "aadd685abb2b6922c6a10d99990279c7981bfb9d"
       },
       "homepage": "https://github.com/chronista-club/plugin-vantage-point",
       "keywords": ["vantage-point", "board", "lane"]
