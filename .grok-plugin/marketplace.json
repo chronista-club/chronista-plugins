@@ -12,7 +12,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/chronista-club/plugin-chronista-style.git",
-        "sha": "678d8aa439fec08463a0701214b1371cc1818433"
+        "sha": "0def5ef4c264b3e174794aa2166ae3c4538f1de6"
       },
       "homepage": "https://github.com/chronista-club/plugin-chronista-style",
       "keywords": ["chronista", "workflow", "tdd", "verification"]
@@ -36,7 +36,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/chronista-club/plugin-vantage-point.git",
-        "sha": "aadd685abb2b6922c6a10d99990279c7981bfb9d"
+        "sha": "ae0ca007bf25ec59d48e2638f8c33a3646f20b64"
       },
       "homepage": "https://github.com/chronista-club/plugin-vantage-point",
       "keywords": ["vantage-point", "board", "lane"]
@@ -48,7 +48,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/chronista-club/plugin-creo-memories.git",
-        "sha": "cb5d3ae83199e8409c405714dfe76b00d615b8c9"
+        "sha": "695692f22141aa03f6ee45ad7928462d81850e93"
       },
       "homepage": "https://github.com/chronista-club/plugin-creo-memories",
       "keywords": ["memory", "creo"]
